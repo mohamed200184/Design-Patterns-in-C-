@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SingleResponsibilityPrinciple": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
